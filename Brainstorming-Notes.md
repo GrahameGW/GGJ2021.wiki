@@ -7,4 +7,6 @@
  7) Roguelike where you can leave items for later generations to find (or find versions of)
  8) Skeleton starts as a skull and attaches to other bits of skeletons
  9) Reverse minesweeper
+ 10) Robot finds kitten
+
 * Time Capsule Items
