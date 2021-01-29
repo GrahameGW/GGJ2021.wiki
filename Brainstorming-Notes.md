@@ -5,4 +5,6 @@
  5) online multiplayer game based around hide-and-seek but with more interesting mechanics
  6) Game with Zelda mechanics where you can only have one item and leave item in cave
  7) Roguelike where you can leave items for later generations to find (or find versions of)
- 
+ 8) Skeleton starts as a skull and attaches to other bits of skeletons
+ 9) Reverse minesweeper
+* Time Capsule Items
