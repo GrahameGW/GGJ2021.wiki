@@ -11,6 +11,7 @@ Loop:
 Themes:
 * Ancestry - leaving things for future generations
 * Memory - losing things, subtle changes that make things cloudy?
+* Sci-fi/time warp?
 
 Aesthetics:
 * The Little Prince?
