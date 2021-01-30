@@ -9,7 +9,7 @@ To be expanded as game is fleshed out
 
 ## Sound
 * Sound Effects (sfx_)
-** Running
+/t* Running
 
 * Music (mx_)
 * Background Level Music
