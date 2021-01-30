@@ -8,6 +8,9 @@ To be expanded as game is fleshed out
 * Item sprites
 
 ## Sound
+### Background Ambience (bg_)
+* Wind
+* Random metal creaks
 ### Sound Effects (sfx_)
 * Running
 * Digging
