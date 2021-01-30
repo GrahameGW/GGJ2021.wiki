@@ -9,10 +9,10 @@ To be expanded as game is fleshed out
 
 ## Sound
 * Sound Effects (sfx_)
-* -Running
-* -Digging
-* -Menu Clicks
+* Running
+* Digging
+* Menu Clicks
 
 * Music (mx_)
-* -Background Level Music
-* -Menu Music
+* Background Level Music
+* Menu Music
