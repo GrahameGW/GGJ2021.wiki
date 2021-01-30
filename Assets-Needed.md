@@ -9,13 +9,15 @@ To be expanded as game is fleshed out
 
 ## Sound
 ### Background Ambience (bg_)
-* Wind
-* Random metal creaks
+* Wind (x)
+* Random metal creaks (x)
 ### Sound Effects (sfx_)
-* Running
-* Digging
-* Menu Clicks
+* Running (x)
+* Digging (x)
+* Menu Clicks (x)
+* Death (x)
+* Bird (x)
 
 ### Music (mx_)
-* Background Level Music
+* Background Level Music (x)
 * Menu Music
