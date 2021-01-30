@@ -8,6 +8,12 @@ To be expanded as game is fleshed out
 * Item sprites
 
 ## Sound
-* Background Music
+* Sound Effects (sfx_)
+** Running
+
+* Music (mx_)
+* Background Level Music
+* Menu Music
 * Run FX
+* Dig SFX
 * Menu button sounds
